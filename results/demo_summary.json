@@ -1,0 +1,89 @@
+{
+  "provenance": "Synthetic demonstration data generated from documented parameters. Not an empirical estimate of elder-fraud losses.",
+  "synthetic_config": {
+    "n_observations": 20000,
+    "tail_probability": 0.08,
+    "lognormal_mu": 7.2,
+    "lognormal_sigma": 1.1,
+    "pareto_xm": 5000.0,
+    "pareto_alpha": 1.35,
+    "seed": 20261214,
+    "provenance": "synthetic demonstration data; not empirical evidence"
+  },
+  "sample": {
+    "n_observations": 20000,
+    "median_loss": 1502.4219856856846,
+    "mean_loss": 3738.3381416300176,
+    "p90_loss": 7612.406966102041,
+    "p99_loss": 28861.65326762352,
+    "maximum_loss": 1376962.8431815703
+  },
+  "best_distribution_by_aic": "lognormal",
+  "distribution_fits": [
+    {
+      "name": "lognormal",
+      "parameters": {
+        "mu": 7.367799510898285,
+        "sigma": 1.2137098336466603
+      },
+      "log_likelihood": -179608.39382811374,
+      "aic": 359220.7876562275,
+      "bic": 359236.59463133255,
+      "ks_statistic": 0.01859230869583839,
+      "ks_pvalue_descriptive": 1.9511036405201662e-06,
+      "n_observations": 20000
+    },
+    {
+      "name": "burr12",
+      "parameters": {
+        "c": 1.5176011844260715,
+        "d": 0.8716624681740212,
+        "scale": 1346.0210395935094
+      },
+      "log_likelihood": -179761.010808366,
+      "aic": 359528.021616732,
+      "bic": 359551.7320793896,
+      "ks_statistic": 0.029801626821185145,
+      "ks_pvalue_descriptive": 7.261141553804315e-16,
+      "n_observations": 20000
+    },
+    {
+      "name": "pareto",
+      "parameters": {
+        "alpha": 0.21923262109482763,
+        "xm": 16.550801545935645
+      },
+      "log_likelihood": -197708.42854031452,
+      "aic": 395420.85708062904,
+      "bic": 395436.6640557341,
+      "ks_statistic": 0.3936608044487624,
+      "ks_pvalue_descriptive": 0.0,
+      "n_observations": 20000
+    }
+  ],
+  "gpd_peaks_over_threshold": {
+    "threshold": 11475.343202980293,
+    "shape_xi": 0.6723508751302198,
+    "scale_beta": 6378.511548437636,
+    "n_observations": 20000,
+    "n_exceedances": 1000,
+    "exceedance_probability": 0.05,
+    "log_likelihood": -10433.04090935599,
+    "return_level_1_in_100_observations": 29983.205746731535,
+    "return_level_1_in_1000_observations": 133640.42754307456,
+    "expected_shortfall_99pct": 87429.68644158843,
+    "hill_xi_k_500": 0.6176042699834063,
+    "hill_xi_k_1000": 0.5989476512022488
+  },
+  "concentration": {
+    "gini": 0.6579497107609391,
+    "top_1pct_share": 0.2301777909966397,
+    "top_5pct_share": 0.41019563291423367,
+    "top_10pct_share": 0.5333556841838297,
+    "top_25pct_share": 0.7469453480735413,
+    "median_loss": 1502.4219856856846,
+    "mean_loss": 3738.3381416300176,
+    "p90_loss": 7612.406966102041,
+    "p99_loss": 28861.65326762352
+  }
+}
