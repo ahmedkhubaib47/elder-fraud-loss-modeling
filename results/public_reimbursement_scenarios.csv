@@ -1,0 +1,17 @@
+severity_family,coverage_rate,deductible,cap,simulated_mean_loss,share_of_dollars_reimbursed,mean_reimbursement_per_loss_report,share_receiving_any,status
+lognormal,0.8,250.0,25000.0,35611.18517108615,0.15363729984501817,5471.206333966627,0.7684025,scenario on grouped-fit distribution; not an empirical estimate
+lognormal,1.0,0.0,25000.0,35611.18517108615,0.1755819014313998,6252.679604564974,1.0,scenario on grouped-fit distribution; not an empirical estimate
+lognormal,0.8,250.0,100000.0,35611.18517108615,0.2868249657953904,10214.1769686301,0.7684025,scenario on grouped-fit distribution; not an empirical estimate
+lognormal,0.5,0.0,10000.0,35611.18517108615,0.07776497217953927,2769.302824109936,1.0,scenario on grouped-fit distribution; not an empirical estimate
+gamma,0.8,250.0,25000.0,16465.304442841338,0.3180646855841059,5237.031880658913,0.4901875,scenario on grouped-fit distribution; not an empirical estimate
+gamma,1.0,0.0,25000.0,16465.304442841338,0.35079443578875963,5775.937182116685,1.0,scenario on grouped-fit distribution; not an empirical estimate
+gamma,0.8,250.0,100000.0,16465.304442841338,0.6268442600264517,10321.181579583126,0.4901875,scenario on grouped-fit distribution; not an empirical estimate
+gamma,0.5,0.0,10000.0,16465.304442841338,0.1513697440656024,2492.3489194751196,1.0,scenario on grouped-fit distribution; not an empirical estimate
+burr12,0.8,250.0,25000.0,710356.4886380461,0.00806449216394681,5728.664336230295,0.93952,scenario on grouped-fit distribution; not an empirical estimate
+burr12,1.0,0.0,25000.0,710356.4886380461,0.009384342976467092,6666.228924938274,1.0,scenario on grouped-fit distribution; not an empirical estimate
+burr12,0.8,250.0,100000.0,710356.4886380461,0.014492332669424731,10294.722547226995,0.93952,scenario on grouped-fit distribution; not an empirical estimate
+burr12,0.5,0.0,10000.0,710356.4886380461,0.004226228444078198,3002.128797717622,1.0,scenario on grouped-fit distribution; not an empirical estimate
+weibull,0.8,250.0,25000.0,21275.12962007565,0.2484215766300227,5285.201243227289,0.6267325,scenario on grouped-fit distribution; not an empirical estimate
+weibull,1.0,0.0,25000.0,21275.12962007565,0.27978531903229387,5952.468928206271,1.0,scenario on grouped-fit distribution; not an empirical estimate
+weibull,0.8,250.0,100000.0,21275.12962007565,0.47432696857105205,10091.36773864668,0.6267325,scenario on grouped-fit distribution; not an empirical estimate
+weibull,0.5,0.0,10000.0,21275.12962007565,0.12260019325844414,2608.335003019724,1.0,scenario on grouped-fit distribution; not an empirical estimate

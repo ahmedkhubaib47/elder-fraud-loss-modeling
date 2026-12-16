@@ -1,0 +1,324 @@
+{
+  "provenance": "Descriptive analysis of published FTC and FBI IC3 aggregates in data/public_aggregates.csv (each row cited with source URL and access date 2026-12-15). Reported losses are not incidence and FTC/IC3 totals must not be added together.",
+  "n_cited_aggregate_rows": 356,
+  "ic3_trend": {
+    "years": [
+      2019,
+      2025
+    ],
+    "complaints_first": 68013.0,
+    "complaints_last": 201266.0,
+    "reported_losses_first": 835164766.0,
+    "reported_losses_last_rounded": 7748000000.0,
+    "complaints_cagr": 0.19820119198256014,
+    "reported_losses_cagr": 0.44956015025893303,
+    "mean_loss_per_complaint_first": 12279.487245085498,
+    "mean_loss_per_complaint_last": 38496.31830512854,
+    "share_complainants_over_100k_2025": 0.061828624804984446
+  },
+  "ic3_composition": {
+    "top_crime_type_2025": "Investment",
+    "top_crime_type_share_of_crime_type_losses_2025": 0.47103253866622424,
+    "top3_share_of_crime_type_losses_2025": 0.6885153368815238,
+    "crime_type_losses_sum_vs_headline_2025": 0.9643069981930821,
+    "crime_type_complaints_sum_vs_headline_2025": 0.8321673804815518,
+    "ai_descriptor_complaints_60plus_2025": 3143.0,
+    "ai_descriptor_losses_60plus_2025": 352496231.0,
+    "ai_descriptor_share_of_headline_losses_2025": 0.045495125322663914,
+    "ai_descriptor_mean_loss_per_complaint_2025": 112152.7938275533,
+    "crypto_descriptor_share_of_headline_losses_2025": 0.5610585385906041,
+    "note": "Descriptors overlap crime types; AI descriptor first captured in 2025 and victims often do not know AI was involved, so it is a floor on AI involvement in reported complaints, not a measure of AI-enabled incidence."
+  },
+  "ftc_trend": {
+    "reported_losses_approx_by_year": {
+      "2020": 600000000.0,
+      "2023": 1900000000.0,
+      "2024": 2400000000.0,
+      "2025": 3000000000.0
+    },
+    "loss_precision_by_year": {
+      "2020": "approximate_rounded",
+      "2023": "approximate_lower_bound",
+      "2024": "approximate_rounded",
+      "2025": "approximate_lower_bound"
+    },
+    "band_counts_by_year": {
+      "2020": {
+        "under_10000": 60930.0,
+        "10000_to_100000": 6965.0,
+        "over_100000": 1136.0
+      },
+      "2024": {
+        "under_10000": 84776.0,
+        "10000_to_100000": 19679.0,
+        "over_100000": 5125.0
+      },
+      "2025": {
+        "under_10000": 93135.0,
+        "10000_to_100000": 22655.0,
+        "over_100000": 6769.0
+      }
+    }
+  },
+  "grouped_severity": {
+    "2024": {
+      "published_median": 900.0,
+      "published_mean_approx": 21901.80689906917,
+      "published_dollar_share_over_100k": 0.68,
+      "loss_reports": 109580.0,
+      "share_reports_over_100k": 0.0467694834823873,
+      "pareto_alpha_from_10k_100k_exceedance_ratio": 0.6848278529471211,
+      "lognormal_sigma_from_median_and_mean": 2.5266300306469858,
+      "lognormal_sigma_from_median_and_tail_over_100k": 2.8088731141359915,
+      "fits": [
+        {
+          "family": "lognormal",
+          "parameters": "{\"mu\": 7.343376963759557, \"sigma\": 2.48628727254587}",
+          "grouped_log_likelihood": -71243.41872095717,
+          "implied_median": 1545.9238375865457,
+          "implied_mean": 34002.494364577025,
+          "implied_p90": 37409.58785413572,
+          "implied_p99": 502497.56568789843,
+          "implied_dollar_share_over_100k": 0.7908245264229942,
+          "published_median": 900.0,
+          "published_mean_approx": 21901.80689906917,
+          "published_dollar_share_over_100k": 0.68
+        },
+        {
+          "family": "gamma",
+          "parameters": "{\"scale\": 144067.77496290192, \"shape\": 0.11451323010439639}",
+          "grouped_log_likelihood": -71243.41872095717,
+          "implied_median": 208.18656758449077,
+          "implied_mean": 16497.666264955184,
+          "implied_p90": 46107.76107718537,
+          "implied_p99": 244651.1810404185,
+          "implied_dollar_share_over_100k": 0.5533835343038311,
+          "published_median": 900.0,
+          "published_mean_approx": 21901.80689906917,
+          "published_dollar_share_over_100k": 0.68
+        },
+        {
+          "family": "burr12",
+          "parameters": "{\"c\": 1.2964108529361071, \"d\": 0.5395242092253232, \"scale\": 1257.7336740900796}",
+          "grouped_log_likelihood": -71243.41872095717,
+          "implied_median": 2639.03941923565,
+          "implied_mean": NaN,
+          "implied_p90": 33463.10535419698,
+          "implied_p99": 909772.2834674367,
+          "implied_dollar_share_over_100k": NaN,
+          "published_median": 900.0,
+          "published_mean_approx": 21901.80689906917,
+          "published_dollar_share_over_100k": 0.68
+        },
+        {
+          "family": "weibull",
+          "parameters": "{\"scale\": 2836.478092533723, \"shape\": 0.31416305825553625}",
+          "grouped_log_likelihood": -71243.41872095718,
+          "implied_median": 883.3183588464819,
+          "implied_mean": 21519.164326067745,
+          "implied_p90": 40339.8111073583,
+          "implied_p99": 366378.9624103092,
+          "implied_dollar_share_over_100k": 0.6695408910730194,
+          "published_median": 900.0,
+          "published_mean_approx": 21901.80689906917,
+          "published_dollar_share_over_100k": 0.68
+        }
+      ],
+      "identification_note": "Three published bands give two free shares; every two-parameter family saturates the grouped likelihood exactly, yet implied medians/means/tail dollar shares disagree with each other and with the published median, approximate mean, and top-band dollar share. Aggregates alone do not identify the severity distribution."
+    },
+    "2025": {
+      "published_median": 900.0,
+      "published_mean_approx": 24478.00651114973,
+      "published_dollar_share_over_100k": 0.7,
+      "loss_reports": 122559.0,
+      "share_reports_over_100k": 0.05523054202465751,
+      "pareto_alpha_from_10k_100k_exceedance_ratio": 0.6381771977967436,
+      "lognormal_sigma_from_median_and_mean": 2.5702667319241437,
+      "lognormal_sigma_from_median_and_tail_over_100k": 2.951230819883863,
+      "fits": [
+        {
+          "family": "weibull",
+          "parameters": "{\"scale\": 3147.6489952492357, \"shape\": 0.30747684050254354}",
+          "grouped_log_likelihood": -83420.60026992841,
+          "implied_median": 955.6668695054401,
+          "implied_mean": 26157.353634539464,
+          "implied_p90": 47425.53287482001,
+          "implied_p99": 451903.06939194305,
+          "implied_dollar_share_over_100k": 0.7181391587183406,
+          "published_median": 900.0,
+          "published_mean_approx": 24478.00651114973,
+          "published_dollar_share_over_100k": 0.7
+        },
+        {
+          "family": "burr12",
+          "parameters": "{\"c\": 0.7289319348084522, \"d\": 1.0074340793377001, \"scale\": 2097.8248627509024}",
+          "grouped_log_likelihood": -83420.60026992841,
+          "implied_median": 2068.515151066076,
+          "implied_mean": NaN,
+          "implied_p90": 41649.25627155907,
+          "implied_p99": 1094125.0283765506,
+          "implied_dollar_share_over_100k": NaN,
+          "published_median": 900.0,
+          "published_mean_approx": 24478.00651114973,
+          "published_dollar_share_over_100k": 0.7
+        },
+        {
+          "family": "lognormal",
+          "parameters": "{\"mu\": 7.383844441152563, \"sigma\": 2.5869423444143282}",
+          "grouped_log_likelihood": -83420.60026992843,
+          "implied_median": 1609.7665398384627,
+          "implied_mean": 45705.76820359989,
+          "implied_p90": 44317.92282298308,
+          "implied_p99": 661306.2100886927,
+          "implied_dollar_share_over_100k": 0.8390348865959983,
+          "published_median": 900.0,
+          "published_mean_approx": 24478.00651114973,
+          "published_dollar_share_over_100k": 0.7
+        },
+        {
+          "family": "gamma",
+          "parameters": "{\"scale\": 163443.13197043547, \"shape\": 0.11626405142335947}",
+          "grouped_log_likelihood": -83420.60026992843,
+          "implied_median": 259.0928170923699,
+          "implied_mean": 19002.56070020564,
+          "implied_p90": 53353.258774703136,
+          "implied_p99": 279606.0874765218,
+          "implied_dollar_share_over_100k": 0.5973176093395276,
+          "published_median": 900.0,
+          "published_mean_approx": 24478.00651114973,
+          "published_dollar_share_over_100k": 0.7
+        }
+      ],
+      "identification_note": "Three published bands give two free shares; every two-parameter family saturates the grouped likelihood exactly, yet implied medians/means/tail dollar shares disagree with each other and with the published median, approximate mean, and top-band dollar share. Aggregates alone do not identify the severity distribution."
+    },
+    "csn2024_all_ages": {
+      "population_note": "All ages, not older adults; included because its 20 published bands show what finer grouping does and does not pin down.",
+      "loss_reports_in_bands": 987520.0,
+      "published_median": 497.0,
+      "published_mean": 12695.63624837978,
+      "fits": [
+        {
+          "family": "burr12",
+          "parameters": "{\"c\": 0.8571850366439413, \"d\": 0.590208871685332, \"scale\": 175.63547086703028}",
+          "grouped_log_likelihood": -2493511.634720249,
+          "implied_median": 449.11962595238055,
+          "implied_mean": NaN,
+          "implied_p90": 16250.589995060556,
+          "implied_p99": 1576207.0921777796,
+          "implied_dollar_share_over_100k": NaN,
+          "published_median": 497.0,
+          "published_mean_approx": 12695.63624837978,
+          "published_dollar_share_over_100k": NaN
+        },
+        {
+          "family": "lognormal",
+          "parameters": "{\"mu\": 6.212715561645221, \"sigma\": 2.480623566054509}",
+          "grouped_log_likelihood": -2498889.684031912,
+          "implied_median": 499.05462647077076,
+          "implied_mean": 10823.36172783288,
+          "implied_p90": 11989.212621304043,
+          "implied_p99": 160092.7991596352,
+          "implied_dollar_share_over_100k": 0.6345906744905738,
+          "published_median": 497.0,
+          "published_mean_approx": 12695.63624837978,
+          "published_dollar_share_over_100k": NaN
+        },
+        {
+          "family": "weibull",
+          "parameters": "{\"scale\": 1387.1483407408805, \"shape\": 0.413648379523339}",
+          "grouped_log_likelihood": -2524207.4626341267,
+          "implied_median": 571.8952881631229,
+          "implied_mean": 4213.783298826448,
+          "implied_p90": 10417.985525022792,
+          "implied_p99": 55657.97916054503,
+          "implied_dollar_share_over_100k": 0.10187792351332396,
+          "published_median": 497.0,
+          "published_mean_approx": 12695.63624837978,
+          "published_dollar_share_over_100k": NaN
+        },
+        {
+          "family": "gamma",
+          "parameters": "{\"scale\": 12015.133365270074, \"shape\": 0.2788729051936823}",
+          "grouped_log_likelihood": -2561486.530365194,
+          "implied_median": 721.020509280349,
+          "implied_mean": 3350.6951478624105,
+          "implied_p90": 9962.725144425509,
+          "implied_p99": 30700.57940726119,
+          "implied_dollar_share_over_100k": 0.0005020591172339969,
+          "published_median": 497.0,
+          "published_mean_approx": 12695.63624837978,
+          "published_dollar_share_over_100k": NaN
+        }
+      ]
+    }
+  },
+  "underreporting": {
+    "ftc_published_older_adult_estimate_range_2025": [
+      13300000000.0,
+      119500000000.0
+    ],
+    "implied_multiplier_vs_reported_approx_2025": [
+      4.433333333333334,
+      39.833333333333336
+    ],
+    "replication_of_ftc_all_age_arithmetic": {
+      "2024": {
+        "replicated_high_estimate_all_ages": 195759701492.5373,
+        "published_high_estimate_all_ages": 195900000000.0,
+        "relative_difference": -0.0007161741064967142
+      },
+      "2025": {
+        "replicated_high_estimate_all_ages": 261138805970.14923,
+        "published_high_estimate_all_ages": 261500000000.0,
+        "relative_difference": -0.001381239119888189
+      },
+      "2024_conservative": {
+        "replicated_conservative_estimate_all_ages": 31305970149.25373,
+        "published_conservative_estimate_all_ages": 31300000000.0,
+        "relative_difference": 0.00019073959277093877
+      }
+    },
+    "scenario_grid_status": "Flat-rate grid is an assumption display, not an estimate; see public_underreporting_scenarios.csv."
+  },
+  "reimbursement_scenarios": {
+    "basis": "Severity families fitted to FTC 2024 older-adult loss bands; universal eligibility; no behavioral response.",
+    "share_of_dollars_reimbursed_range_by_design": {
+      "coverage=0.5, deductible=0.0, cap=10000.0": [
+        0.004226228444078198,
+        0.1513697440656024
+      ],
+      "coverage=0.8, deductible=250.0, cap=25000.0": [
+        0.00806449216394681,
+        0.3180646855841059
+      ],
+      "coverage=0.8, deductible=250.0, cap=100000.0": [
+        0.014492332669424731,
+        0.6268442600264517
+      ],
+      "coverage=1.0, deductible=0.0, cap=25000.0": [
+        0.009384342976467092,
+        0.35079443578875963
+      ]
+    },
+    "mean_reimbursement_per_loss_report_range_by_design": {
+      "coverage=0.5, deductible=0.0, cap=10000.0": [
+        2492.3489194751196,
+        3002.128797717622
+      ],
+      "coverage=0.8, deductible=250.0, cap=25000.0": [
+        5237.031880658913,
+        5728.664336230295
+      ],
+      "coverage=0.8, deductible=250.0, cap=100000.0": [
+        10091.36773864668,
+        10321.181579583126
+      ],
+      "coverage=1.0, deductible=0.0, cap=25000.0": [
+        5775.937182116685,
+        6666.228924938274
+      ]
+    },
+    "identification_note": "Capped mean reimbursement per loss report is comparatively stable across families, while the share of total dollars reimbursed is not: the cap truncates exactly the tail that grouped aggregates cannot identify (one fitted family has infinite mean).",
+    "status": "Scenario range across severity families; the spread is model uncertainty the aggregates cannot resolve."
+  }
+}

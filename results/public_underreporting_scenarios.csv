@@ -1,0 +1,6 @@
+assumed_flat_dollar_reporting_rate,reported_total,implied_total_scenario,multiplier_vs_reported,status
+0.5,3000000000.0,6000000000.0,2.0,"assumption, not an estimate"
+0.25,3000000000.0,12000000000.0,4.0,"assumption, not an estimate"
+0.1,3000000000.0,30000000000.0,10.0,"assumption, not an estimate"
+0.05,3000000000.0,60000000000.0,20.0,"assumption, not an estimate"
+0.02,3000000000.0,150000000000.0,50.0,"assumption, not an estimate"
