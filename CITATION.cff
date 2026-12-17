@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Elder Fraud Loss Modeling"
+abstract: "Research-in-progress analysis of published FTC and FBI IC3 aggregates on fraud losses reported by older adults: severity-led growth, grouped severity calibration and non-identification, underreporting replication, and labeled reimbursement scenarios."
+type: software
+version: 0.1.0
+date-released: 2026-12-17
+repository-code: "https://github.com/ahmedkhubaib47/elder-fraud-loss-modeling"
+url: "https://github.com/ahmedkhubaib47/elder-fraud-loss-modeling"
+authors:
+  - family-names: "Khubaib"
+    given-names: "Ahmed"
+    affiliation: "Georgia State University"
+keywords:
+  - elder fraud
+  - loss modeling
+  - severity distribution
+  - FTC
+  - FBI IC3
+  - underreporting

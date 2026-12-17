@@ -1,5 +1,39 @@
 # Elder Fraud Loss Modeling
 
+Ahmed Khubaib — MS in Quantitative Risk Analysis and Management, Georgia State University (expected May 2027); BSc (Hons) Management Science, LUMS
+
+## Abstract
+
+**Research in progress.** This repository analyzes published Federal
+Trade Commission (FTC) and FBI Internet Crime Complaint Center (IC3)
+aggregates on fraud losses reported by older adults (ages 60+) in the
+United States, and asks what those aggregates can and cannot
+identify. IC3 reported losses for complainants 60+ rose from $835
+million (2019) to $7.748 billion (2025), with mean reported loss per
+complaint roughly tripling, so growth is severity-led. Grouped
+severity fits show that the FTC's three published loss-size bands
+cannot identify the severity distribution: four standard families
+fit the bands exactly while implying medians from $208 to $2,639.
+Underreporting ranges and reimbursement results are reported as
+labeled scenarios under stated assumptions, and a separate synthetic
+demonstration exercises the microdata severity toolkit. No estimate
+of true incidence is claimed.
+
+## Research question and contribution
+
+**Question.** What do published complaint aggregates establish about
+the level, composition, and severity distribution of elder-fraud
+losses, and where does identification fail?
+
+**Contribution.** A provenance-tracked table of 356 cited public
+figures with per-row source, URL, and access date; reconciliation of
+FTC and IC3 coverage so the two overlapping totals are never added;
+grouped (interval-censored) severity calibration showing
+non-identification across families; replication of the FTC
+underreporting arithmetic from its footnoted inputs; and
+reimbursement scenario analysis that separates well-pinned capped
+per-victim costs from unidentified aggregate dollar shares.
+
 **Status: research in progress.** Descriptive analysis of published FTC and
 FBI IC3 aggregates on fraud losses reported by older adults (60+) in the
 United States, with severity-distribution calibration, underreporting
@@ -29,6 +63,32 @@ reports and the Consumer Sentinel Network Data Book 2024 (e.g.
 FTC headline totals are publisher-rounded ("about $600 million", "over
 $3 billion") and are labeled as such in the data; FTC and IC3 totals cover
 different, overlapping populations and must never be added together.
+
+## Methods
+
+Trends and composition are computed directly from the cited
+aggregates, with publisher rounding and denominator differences
+retained and flagged. Severity families (lognormal, Weibull, gamma,
+Burr XII) are fitted by grouped maximum likelihood to published
+loss-size bands and checked against published medians, means, and
+top-band dollar shares; disagreement across families is reported as
+the finding, not averaged away. Underreporting analysis replicates
+the FTC's published calculation and adds a labeled flat-rate scenario
+grid. Reimbursement scenarios apply stated coverage designs to each
+fitted family with universal eligibility and no behavioral response.
+The synthetic demonstration (20,000 losses; seed 20261214) exercises
+distribution fitting, peaks-over-threshold generalized Pareto
+estimation, and concentration measures, and is not empirical.
+Details are in [`docs/methodology.md`](docs/methodology.md).
+
+**Access and reuse.** The source reports are public FTC and FBI IC3
+publications, accessed 2026-12-15 at the URLs recorded per row in
+`data/public_aggregates.csv` and in
+[`docs/data_sources.md`](docs/data_sources.md). This repository
+redistributes transcribed aggregate figures with citation, not the
+source reports; no reuse license for the source publications is
+claimed here, and users should cite the original FTC/IC3 reports for
+any figure they reuse.
 
 ## Results: reported losses are rising, driven by large losses
 
@@ -185,7 +245,15 @@ of dollars.
   estimator-recovery tests.
 - `docs/data_sources.md`, `docs/methodology.md` — provenance and methods.
 
-## Reproduce
+## Reproducibility
+
+Environment: Python with [`requirements.txt`](requirements.txt)
+(NumPy, pandas, SciPy, Matplotlib); no network access is needed
+because the cited aggregates are committed. The synthetic
+demonstration uses seed 20261214 and scenario/bootstrap routines use
+fixed seeds recorded in code (20261214/20261215), so reruns reproduce
+the committed tables and figures.
+
 
 ```bash
 python -m pip install -r requirements.txt
@@ -218,6 +286,37 @@ python scripts/run_demo_analysis.py         # synthetic demonstration
 - Underreporting ranges and reimbursement results are scenario arithmetic
   under stated assumptions, except where the FTC's published estimates are
   reported or replicated as such.
+
+## References
+
+- Federal Bureau of Investigation, Internet Crime Complaint Center.
+  *Internet Crime Reports* and *Elder Fraud Reports*, 2019–2025.
+  https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf
+  (earlier years at the same path pattern; full register in
+  [`docs/data_sources.md`](docs/data_sources.md)).
+- Federal Trade Commission. *Protecting Older Consumers*,
+  2023–2024, 2024–2025, and 2025–2026 reports.
+  https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf
+- Federal Trade Commission. *Consumer Sentinel Network Data Book
+  2024*. https://www.ftc.gov/system/files/ftc_gov/pdf/csn-annual-data-book-2024.pdf
+
+## Citation
+
+If you use this work, please cite it using the metadata in
+[`CITATION.cff`](CITATION.cff):
+
+> Khubaib, A. (2026). *Elder Fraud Loss Modeling* (Version 0.1.0) [Software].
+> https://github.com/ahmedkhubaib47/elder-fraud-loss-modeling
+
+```bibtex
+@software{khubaib_2026_elder_fraud_loss_modeling,
+  author  = {Khubaib, Ahmed},
+  title   = {Elder Fraud Loss Modeling},
+  version = {0.1.0},
+  year    = {2026},
+  url     = {https://github.com/ahmedkhubaib47/elder-fraud-loss-modeling}
+}
+```
 
 ## Author
 
