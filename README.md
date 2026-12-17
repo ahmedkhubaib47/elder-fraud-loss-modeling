@@ -180,7 +180,7 @@ of dollars.
 - `scripts/run_public_analysis.py` — public-aggregate analysis, tables,
   figures, `results/public_summary.json`.
 - `scripts/run_demo_analysis.py` — synthetic demonstration.
-- `tests/` — citation/schema validation, reconciliation identities,
+- `tests/` — 29 unit tests: citation/schema validation, reconciliation identities,
   grouped-fit recovery on synthetic bands, sensitivity arithmetic, and
   estimator-recovery tests.
 - `docs/data_sources.md`, `docs/methodology.md` — provenance and methods.
@@ -218,3 +218,7 @@ python scripts/run_demo_analysis.py         # synthetic demonstration
 - Underreporting ranges and reimbursement results are scenario arithmetic
   under stated assumptions, except where the FTC's published estimates are
   reported or replicated as such.
+
+## Author
+
+**Ahmed Khubaib** — MS in Quantitative Risk Analysis and Management, Georgia State University (expected May 2027); BSc (Hons) Management Science, LUMS. LinkedIn: [linkedin.com/in/ahmed-khubaib47](https://www.linkedin.com/in/ahmed-khubaib47)
